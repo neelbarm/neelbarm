@@ -12,7 +12,9 @@ Based in New York City.
 
 | | |
 |---|---|
-| **[Plancheck](https://github.com/neelbarm/plancheck)** | A document intake agent that knows which of its own answers to trust. Every field carries its source, a second independent pass audits each value, and anything unverified goes to a person. [Live demo](https://plancheck-neel.netlify.app/) |
+| **[trustlayer](https://github.com/neelbarm/trustlayer)** | A dependency-free Python library for deciding when a language model's output can be acted on. Confidence, independent verification, per-field risk policy, threshold calibration. |
+| **[mcp-trustlayer](https://github.com/neelbarm/mcp-trustlayer)** | An MCP server that lets an agent ask whether it is allowed to act on its own output. Protocol implemented directly over stdio JSON-RPC. |
+| **[Plancheck](https://github.com/neelbarm/plancheck)** | The same idea applied end to end to permit intake. Every field carries its source, a second pass audits each value, and anything unverified goes to a person. [Live demo](https://plancheck-neel.netlify.app/) |
 | **[Klauza](https://github.com/neelbarm/Klauza)** | An agent on the Claude API that reads contracts and flags predatory clauses, with confidence scoring and escalation. |
 | **[Everpage](https://apps.apple.com/us/app/everpage-0272a9/id6788593833)** | A social reading app shipped to the App Store. Streaks, friend leaderboards, synchronised reading rooms, ISBN scanning. |
 | **[The Common Collective](https://github.com/neelbarm/thecommoncollectivenyc)** | A community product that reached 300 members in its first week. |
